@@ -5,15 +5,20 @@ Then use ttyd (https://github.com/tsl0922/ttyd) to share the terminal running op
 Now enjoy your dynamic app from anywhere!
 
 
+### start the app
 
-### tunnel
+```
+npm run dev
+```
+
+### tunnel the local server running the app
 
 ```
 cloudflared tunnel --url http://localhost:5173
 ```
 
 
-### ttyd + opencode
+### ttyd opencode terminal
 
 ```
 ttyd --writable opencode
@@ -25,6 +30,13 @@ ttyd --writable opencode -s sis_3a9fe5e4affenFAG0u1kxFXkvV
 ttyd -c user:1234 --writable opencode -s sis_3a9fe5e4affenFAG0u1kxFXkvV
 ```
 
+### tunnel the local server running the app
+
+```
+cloudflared tunnel --url http://localhost:7681
+```
+
+Now access the urls from tunnels for opencode and the app.
 
 
 ## Links
